@@ -70,3 +70,5 @@ Then open `index.html` in the browser (for example http://localhost:8000).
 ## Author
 
 **Noam Lavi** · [GitHub](https://github.com/nlnl03)
+**Nadav Meir** · [GitHub](https://github.com/nadavxmeir)
+
